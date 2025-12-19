@@ -9,3 +9,5 @@ cortex-m = { workspace = true }
 cortex-m-rt = { workspace = true }
 embedded-hal = { workspace = true }
 panic-halt = { workspace = true }
+smart-leds = "0.3"
+ws2812-pio = "0.7"
