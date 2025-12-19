@@ -1,0 +1,24 @@
+[package]
+name = "data-logger"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+adafruit-kb2040 = { workspace = true }
+cortex-m = { workspace = true }
+cortex-m-rt = { workspace = true }
+embedded-hal = { workspace = true }
+panic-halt = { workspace = true }
+usb-device = { workspace = true }
+usbd-serial = { workspace = true }
+heapless = { workspace = true }
+fugit = { workspace = true }
+
+# TODO: Add sensor drivers as needed
+# dht-sensor = "0.2"  # DHT11/DHT22 temperature/humidity
+# bme280 = "0.4"      # BME280 temp/humidity/pressure (I2C)
+# ds18b20 = "0.1"     # DS18B20 temperature (1-Wire)
+
+# TODO: Add storage options
+# embedded-sdmmc = "0.7"  # SD card support (SPI)
+# sequential-storage = "0.6"  # Flash storage

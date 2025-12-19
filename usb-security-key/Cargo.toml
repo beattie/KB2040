@@ -1,0 +1,19 @@
+[package]
+name = "usb-security-key"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+adafruit-kb2040 = { workspace = true }
+cortex-m = { workspace = true }
+cortex-m-rt = { workspace = true }
+embedded-hal = { workspace = true }
+panic-halt = { workspace = true }
+usb-device = { workspace = true }
+usbd-hid = { workspace = true }
+heapless = { workspace = true }
+
+# TODO: Consider adding crypto libraries
+# sha2 = { version = "0.10", default-features = false }
+# hmac = { version = "0.12", default-features = false }
+# ed25519-dalek = { version = "2", default-features = false }

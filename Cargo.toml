@@ -1,0 +1,27 @@
+[workspace]
+members = [
+    "blink",
+    "usb-security-key",
+    "data-logger",
+    "mouse-wiggler",
+]
+resolver = "2"
+
+[workspace.dependencies]
+# Common dependencies shared across all projects
+adafruit-kb2040 = { version = "0.7", features = ["boot2", "rt"] }
+cortex-m = "0.7"
+cortex-m-rt = "0.7"
+embedded-hal = "0.2"
+panic-halt = "0.2"
+usb-device = "0.3"
+usbd-hid = "0.7"
+usbd-serial = "0.2"
+rp2040-hal = "0.10"
+fugit = "0.3"
+heapless = "0.8"
+
+[profile.release]
+debug = true
+lto = true
+opt-level = "z"

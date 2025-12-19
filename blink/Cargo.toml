@@ -1,0 +1,11 @@
+[package]
+name = "blink"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+adafruit-kb2040 = { workspace = true }
+cortex-m = { workspace = true }
+cortex-m-rt = { workspace = true }
+embedded-hal = { workspace = true }
+panic-halt = { workspace = true }
